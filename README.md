@@ -1,10 +1,10 @@
-# Nexus Office 1.6 para Windows
+# Nexus Office 1.7 para Windows
 
-[**Descargar Nexus Office completo para Windows x64 · ZIP**](https://github.com/andresleonvabogado-blip/nexus-office/releases/download/v1.6.0/Nexus-Office-1.6-Completo-Windows-x64.zip)
+[**Descargar Nexus Office completo para Windows x64 · ZIP**](https://github.com/andresleonvabogado-blip/nexus-office/releases/download/v1.7.0/Nexus-Office-1.7-Completo-Windows-x64.zip)
 
 Toda la aplicación en una sola descarga. Incluye lectura y anotación, PDF Studio, reconocimiento de texto y voz en español, Mi agenda y cinco modelos para preparar documentos en Word. El procesamiento es local. Nexus Secretaría se distribuye por separado.
 
-![Pantalla inicial de la versión completa con Mi agenda y modo Ahorro](Inicio16.png)
+![Pantalla inicial de la versión completa con Mi agenda y modo Ahorro](Inicio17.png)
 
 ## Primer inicio
 
@@ -13,6 +13,13 @@ Toda la aplicación en una sola descarga. Incluye lectura y anotación, PDF Stud
 3. Abre `ABRIR.cmd` y deja la consola minimizada. El programa incluye Python y abre su interfaz en Edge o el navegador predeterminado. Mantén las protecciones de Windows activas. El paquete no tiene firma digital.
 4. La edición de escritorio utiliza la biblioteca local de Office del mismo perfil. Si migras desde el HTML, importa tu respaldo desde **Respaldo → Elegir copia ZIP**. Comprueba tus archivos y notas antes de retirar la versión anterior.
 5. Pulsa **Guía** o **F1** en cada módulo. La carpeta incluye `GUIA.html` y `LEEME.txt`. Usa **Salir** al terminar para cerrar los procesos de la aplicación.
+
+## Cómo organizar y foliar expedientes
+
+1. En **Biblioteca → Organizar** pulsa Favorito y añade etiquetas separadas por comas. Los favoritos y etiquetas se guardan con las copias de Office.
+2. Filtra por etiqueta o favorito y busca dentro del documento. **Índice CSV** descarga la lista filtrada de archivos con sus etiquetas. El índice no incluye las coincidencias por página. Revisa los nombres antes de compartirlo.
+3. Abre el PDF desde Reader y usa **Foliar copia** o entra en **Foliar PDF**. Configura prefijo, inicio y posición. Puedes dejar intacta la portada y añadir una marca como BORRADOR. La muestra es ilustrativa. Verifica el resultado y conserva el original.
+4. Se admiten PDF de hasta 40 MiB y 400 páginas en la herramienta de foliado. El sello visual no es una firma ni una censura. Si necesitas ocultar información, exporta y verifica la copia de **Redact** antes de foliarla. Evita modificar documentos firmados.
 
 ## De una fecha en el documento a tu agenda
 
@@ -26,11 +33,11 @@ Toda la aplicación en una sola descarga. Incluye lectura y anotación, PDF Stud
 
 El modo **Ahorro** ajusta la vista de Reader al espacio disponible. **Detalle** mejora la vista de letra pequeña. La exportación y el OCR conservan su resolución. Desde ese mismo botón puedes cerrar individualmente herramientas que ya no usas. Descarga antes los trabajos pendientes.
 
-En una prueba de apertura con 120 transcripciones ficticias de 120.000 caracteres más una etiqueta, la mediana del pico de memoria del proceso del servicio local pasó de 82,66 MiB en 1.5 a 23,07 MiB en 1.6. Se hicieron cinco ejecuciones independientes por versión en Linux con SQLite, leyendo la primera respuesta de inicio. La prueba excluye el navegador, el OCR y la transcripción en curso. El resultado en Windows puede variar.
+En una prueba de apertura con 120 transcripciones ficticias de 120.000 caracteres más una etiqueta, la mediana del pico de memoria del proceso del servicio local pasó de 82,66 MiB en 1.5 a 23,14 MiB en 1.7. Se hicieron cinco ejecuciones independientes por versión en Linux con SQLite, leyendo la primera respuesta de inicio. La prueba excluye el navegador, el OCR y la transcripción en curso. El resultado en Windows puede variar.
 
 ## Privacidad y copias
 
-La agenda se guarda con los datos locales de Office y se incluye en Respaldo. Las notas y los archivos descargados en claro pueden incluir información de clientes. Conserva el ZIP en un lugar protegido. Las copias grandes se organizan en partes internas dentro del mismo ZIP. Restáuralas con la versión 1.6. Para compartir el programa utiliza el ZIP de distribución original.
+La agenda se guarda con los datos locales de Office y se incluye en Respaldo. Las notas y los archivos descargados en claro pueden incluir información de clientes. Conserva el ZIP en un lugar protegido. Las copias grandes se organizan en partes internas dentro del mismo ZIP. Restáuralas con la versión 1.7. Para compartir el programa utiliza el ZIP de distribución original.
 
 ## Ejemplo práctico de Reader
 
@@ -58,14 +65,15 @@ Cada módulo tiene una franja con pasos y un botón Guía. Consulta el manual co
 
 ## Comprobación y desarrollo
 
-- [Fuentes de Windows 1.6, pruebas y constructor](Codigo-Windows-1.6.zip). La reconstrucción toma los motores binarios del ZIP completo. Las instrucciones se incluyen dentro del paquete de código.
+- [Fuentes de Windows 1.7, pruebas y constructor](Codigo-Windows-1.7.zip). La reconstrucción toma los motores binarios del ZIP completo. Las instrucciones se incluyen dentro del paquete de código.
+- La prueba de Biblioteca y foliado está en `pruebas/biblioteca17.py`. Requiere Playwright, Chromium y PyMuPDF.
 - Las pruebas de integración se hicieron en Linux con Chromium y con la biblioteca de voz para Linux. La distribución de Windows se comprobó mediante inventario y reconstrucción. La prueba en un equipo Windows físico, el escáner WIA, la cámara y la captura de audio del sistema siguen pendientes.
-- Las fuentes HTML de la raíz corresponden a la [edición portátil anterior 1.5](https://github.com/andresleonvabogado-blip/nexus-office/releases/tag/v1.5.0). La versión 1.6 está pensada para Windows x64.
+- Las fuentes HTML de la raíz corresponden a la [edición portátil anterior 1.5](https://github.com/andresleonvabogado-blip/nexus-office/releases/tag/v1.5.0). La versión 1.7 está pensada para Windows x64.
 
 SHA-256 de la descarga completa de Windows
 
 ```text
-0d6ce0e04b5a5c7cb1742048830f6f3355436e5da52b6828f9d7f2c419ec8261
+4954d6dbe2681d156a71d158780206cd98e89baeaf2fc7b78cfb78b52ac7f940
 ```
 
 <details>
