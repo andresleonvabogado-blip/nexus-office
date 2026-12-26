@@ -1,0 +1,32 @@
+{
+  "nombre": "Nexus-Office-1.5-Local.html",
+  "titulo": "Nexus Office 1.5",
+  "js": [
+    "terceros/fflate.min.js",
+    "terceros/pdf-lib.min.js",
+    "terceros/tesseract.js.min.js",
+    "terceros/diff.min.js",
+    "terceros/exceljs.min.js",
+    "terceros/papaparse.min.js",
+    "comun/motor.js",
+    "src/office15/studio.js",
+    "src/office15/app.js"
+  ],
+  "css": [
+    "src/office15/estilos.css"
+  ],
+  "recursos": {
+    "core": "recursos/tesseract-core-lstm.wasm.js",
+    "worker": "recursos/tesseract-worker.js",
+    "pdf": "recursos/pdf.min.mjs",
+    "pdfworker": "recursos/pdf.worker.min.mjs",
+    "spa": "recursos/spa.traineddata",
+    "eng": "recursos/eng.traineddata",
+    "example": "recursos/ejemplo.pdf",
+    "voice": "recursos/vosk-worker.js",
+    "model": "recursos/vosk-small-es-0.42.tar.gz",
+    "studio": "src/office15/studio.html",
+    "font": "src/office15/pdf.ttf"
+  },
+  "original": "15c07148cf5dfcbafa2c33c5257067737c2414a3d782f82f0c0641aef9fc8dad"
+}
