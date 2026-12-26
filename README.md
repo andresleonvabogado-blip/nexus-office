@@ -1,22 +1,36 @@
-# Nexus Office 1.5
+# Nexus Office 1.6 para Windows
 
-Oficina personal sin conexión para documentos, expedientes y estudio. Esta publicación es independiente de Nexus Secretaría.
+[**Descargar Nexus Office completo para Windows x64 · ZIP**](https://github.com/andresleonvabogado-blip/nexus-office/releases/download/v1.6.0/Nexus-Office-1.6-Completo-Windows-x64.zip)
 
-[**Descargar Office completo para Windows x64**](https://github.com/andresleonvabogado-blip/nexus-office/releases/download/v1.5.0/Nexus-Office-1.5-Completo-Windows-x64.zip) · [HTML local](https://github.com/andresleonvabogado-blip/nexus-office/releases/download/v1.5.0/Nexus-Office-1.5-Local.html) · [Código completo](https://github.com/andresleonvabogado-blip/nexus-office/releases/download/v1.5.0/Nexus-Office-1.5-Codigo.zip)
+Toda la aplicación en una sola descarga. Incluye lectura y anotación, PDF Studio, reconocimiento de texto y voz en español, Mi agenda y cinco modelos para preparar documentos en Word. El procesamiento es local. Nexus Secretaría se distribuye por separado.
 
-![Reader con una cita subrayada en el documento de práctica](Reader.png)
+![Pantalla inicial de la versión completa con Mi agenda y modo Ahorro](Inicio16.png)
 
-## Qué abrir
+## Primer inicio
 
-- **Windows x64 completo**. Extrae todo el ZIP en una carpeta nueva y corta, por ejemplo Descargas\Nexus. Entra en Nexus Office. Usa REVISAR.cmd para ensayar con material ficticio. Abre ABRIR.cmd y mantén la consola minimizada hasta pulsar Salir. El programa usa Edge o el navegador predeterminado y servicios locales bajo demanda. No requiere una instalación de Python. La distribución es portátil y no tiene firma propia. Mantén activadas las protecciones de Windows.
-- **HTML local**. Descarga Nexus-Office-1.5-Local.html, guárdalo en una carpeta fija y ábrelo con Edge o Chrome. No lo abras en un visor de correo. El modelo de voz y el OCR están incluidos. Usa el mismo perfil y evita el modo privado. Un cambio de carpeta, de perfil o de navegador puede separar los datos. Conserva una copia.
+1. Si ya usas Office, guarda tu copia en **Respaldo → Descargar copia completa**. Haz las copias de Legal y Deep Focus desde cada módulo. Cierra las sesiones con **Salir**.
+2. Pulsa **Extraer todo** en el ZIP. Usa una carpeta nueva y corta. Abre la carpeta **Nexus Office** y ejecuta `REVISAR.cmd` para comprobar los componentes. Al finalizar la comprobación, la ventana puede cerrarse.
+3. Abre `ABRIR.cmd` y deja la consola minimizada. El programa incluye Python y abre su interfaz en Edge o el navegador predeterminado. Mantén las protecciones de Windows activas. El paquete no tiene firma digital.
+4. La edición de escritorio utiliza la biblioteca local de Office del mismo perfil. Si migras desde el HTML, importa tu respaldo desde **Respaldo → Elegir copia ZIP**. Comprueba tus archivos y notas antes de retirar la versión anterior.
+5. Pulsa **Guía** o **F1** en cada módulo. La carpeta incluye `GUIA.html` y `LEEME.txt`. Usa **Salir** al terminar para cerrar los procesos de la aplicación.
 
-## Antes de cambiar de versión
+## De una fecha en el documento a tu agenda
 
-1. Abre la versión que ya usas y entra en **Respaldo → Descargar copia completa**. Protege ese ZIP, que contiene documentos originales sin cifrar. La opción de copia NXV cifra respaldos de hasta 32 MiB.
-2. En la versión nueva elige **Respaldo → Elegir copia ZIP**. Comprueba que se vean las notas y los documentos antes de retirar la anterior. La restauración prioriza el registro más reciente. No fusiona notas modificadas por separado.
-3. Legal y Deep Focus tienen copias propias. En el HTML, las fichas de Legal también forman parte del respaldo de Office y se consultan en Lex al abrirlo en el escritorio. El índice de carpetas se crea de nuevo en el equipo de destino. El JSON de Legal del navegador y la copia SQLite de Legal de Windows son formatos diferentes.
-4. Para repartir la app envía únicamente el ZIP de distribución original o el HTML. No adjuntes bibliotecas ni respaldos.
+- En **Reader → Ver fechas**, revisa la frase y su página. En un escaneo usa primero el OCR. El reconocimiento admite fechas como 23/03/2027, 2027-03-23 o 23 de marzo de 2027. Se muestran hasta 250 coincidencias, una por fecha y página.
+- Pulsa **Agendar** en la coincidencia o **Agendar página** para escribir la fecha. Elige la actividad y confirma. No se calculan plazos jurídicos.
+- En **Mi agenda** puedes filtrar, editar, completar y reabrir tareas. Pulsa el nombre del documento para volver al punto de lectura. Los avisos aparecen en la aplicación.
+- **Excel · CSV** descarga la selección. **Calendario · ICS** exporta títulos y fechas de los pendientes visibles como eventos de día completo. Importa el archivo una sola vez en tu calendario. No hay sincronización automática.
+- En **Draft** elige una solicitud de información, remisión de documentos, ficha de jurisprudencia, informe de seguimiento o confirmación de cita. Pulsa **Usar modelo**, completa los campos y revisa la vista previa antes de exportar Word.
+
+## Rendimiento
+
+El modo **Ahorro** ajusta la vista de Reader al espacio disponible. **Detalle** mejora la vista de letra pequeña. La exportación y el OCR conservan su resolución. Desde ese mismo botón puedes cerrar individualmente herramientas que ya no usas. Descarga antes los trabajos pendientes.
+
+En una prueba de apertura con 120 transcripciones ficticias de 120.000 caracteres más una etiqueta, la mediana del pico de memoria del proceso del servicio local pasó de 82,66 MiB en 1.5 a 23,07 MiB en 1.6. Se hicieron cinco ejecuciones independientes por versión en Linux con SQLite, leyendo la primera respuesta de inicio. La prueba excluye el navegador, el OCR y la transcripción en curso. El resultado en Windows puede variar.
+
+## Privacidad y copias
+
+La agenda se guarda con los datos locales de Office y se incluye en Respaldo. Las notas y los archivos descargados en claro pueden incluir información de clientes. Conserva el ZIP en un lugar protegido. Las copias grandes se organizan en partes internas dentro del mismo ZIP. Restáuralas con la versión 1.6. Para compartir el programa utiliza el ZIP de distribución original.
 
 ## Ejemplo práctico de Reader
 
@@ -39,17 +53,23 @@ Oficina personal sin conexión para documentos, expedientes y estudio. Esta publ
 
 Cada módulo tiene una franja con pasos y un botón Guía. Consulta el manual completo desde **Guía → Descargar manual** o abre GUIA.html en la carpeta de Windows. Guarda los resultados de Anexos, Actas y Repaso antes de cerrar. Las descargas se guardan en claro salvo las que cifres explícitamente.
 
-## Diferencias entre ediciones
 
-El escáner WIA y los procesos de Windows necesitan la edición completa. La cámara y la captura de sonido dependen de permisos y hardware. El HTML requiere elegir la carpeta que se va a indexar y compartir el audio que se va a transcribir. Los motores de PDF, formatos de respaldo y límites de memoria pueden diferir. Se recomienda dividir expedientes grandes.
+![Práctica de lectura y subrayado en Reader](Reader.png)
 
-## Código y pruebas
+## Comprobación y desarrollo
 
-Con Python 3.12 ejecuta `python construir.py --verificar` para generar el HTML de referencia en salida. Las fuentes de la página se encuentran en src/office15. Los tres módulos incorporados están en el objeto desks de app.js. Los motores de escritorio se encuentran en windows/app y windows/extras. El constructor HTML recalcula la política de scripts. Para compilar cambios propios omite --verificar.
+- [Fuentes de Windows 1.6, pruebas y constructor](Codigo-Windows-1.6.zip). La reconstrucción toma los motores binarios del ZIP completo. Las instrucciones se incluyen dentro del paquete de código.
+- Las pruebas de integración se hicieron en Linux con Chromium y con la biblioteca de voz para Linux. La distribución de Windows se comprobó mediante inventario y reconstrucción. La prueba en un equipo Windows físico, el escáner WIA, la cámara y la captura de audio del sistema siguen pendientes.
+- Las fuentes HTML de la raíz corresponden a la [edición portátil anterior 1.5](https://github.com/andresleonvabogado-blip/nexus-office/releases/tag/v1.5.0). La versión 1.6 está pensada para Windows x64.
 
-Guarda también el ZIP de Windows. `python reconstruir_windows.py "Nexus-Office-1.5-Completo-Windows-x64.zip"` comprueba las huellas y combina los archivos editables de windows con los binarios de runtime, nativo y ocr del ZIP de referencia. Si cambias archivos fuente existentes usa --editado. Conserva las licencias de terceros. El ZIP de código no contiene los binarios de Windows.
+SHA-256 de la descarga completa de Windows
 
-Se incluyen pruebas de desarrollo con datos ficticios. Los scripts pruebas/flujos.py, pruebas/pdf.py y pruebas/modulos.py usan Playwright con Chromium, python-docx, pypdf, openpyxl y psutil en Linux. Genera el HTML antes de correrlos. Para elegir otra instalación de Chromium, configura la variable CHROMIUM. Se probaron la interfaz y motores en Linux con Chromium, con la biblioteca de voz de Linux para probar el motor de escritorio. Se verificó el contenido del paquete de Windows. El inicio nativo en Windows, el micrófono, el sonido del equipo, la cámara y los controladores WIA requieren pruebas físicas. No hay certificación externa de seguridad.
+```text
+0d6ce0e04b5a5c7cb1742048830f6f3355436e5da52b6828f9d7f2c419ec8261
+```
+
+<details>
+<summary>Desarrollo de la edición HTML 1.5</summary>
 
 ## Trabajar desde la rama principal
 
@@ -71,3 +91,5 @@ SHA-256 del ZIP de código
 ```text
 e1efd0393b3f267d14d2b5a72a6283e2873f56376b7174edca1f6d7107f3aa37
 ```
+
+</details>
